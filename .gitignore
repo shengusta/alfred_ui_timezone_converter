@@ -1,0 +1,18 @@
+.DS_Store
+.AppleDouble
+._*
+
+# Generated builds and exported workflow packages
+/build/
+/dist/
+*.alfredworkflow
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python caches, if used by development tools
+__pycache__/
+*.py[cod]
+.venv/
